@@ -1,0 +1,7 @@
+
+…
+java:S1854"=Remove this useless assignment to local variable "animalOne".(Ú‚¬·ùÿÿÿÿ8×Çœß3J$1c59438e-7b54-415b-ab38-31b709833b6f
+v
+java:S1481".Remove this unused "animalOne" local variable.(Ú‚¬·ùÿÿÿÿ8Ÿ×Çœß3J$f9a54585-264e-4247-b891-0b2d9242f826
+ƒ	java:S125"<This block of commented-out lines of code should be removed.(ÅÎğ´ÿÿÿÿÿ8Ÿ×Çœß3J$5848380b-e3f1-4104-af90-706b84a4ef0d
+r	java:S106"+Replace this use of System.out by a logger.(‰ÌÏîùÿÿÿÿ8 ×Çœß3J$d79566fd-986d-4168-94e6-4caa77186ece

@@ -1,0 +1,10 @@
+
+ï	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(å£≈∞J$68e1c704-da8b-42a8-9325-df9f1d9d0f2f
+w
+java:S1854";Remove this useless assignment to local variable "section".(Åπ‚ÛJ$9131fd8b-7aa8-42fa-b597-3bcd18f2dd59
+q
+java:S1854"6Remove this useless assignment to local variable "id".(à–∫|J$4e012877-0645-4c7e-80f1-5b9d2d517421
+b
+java:S1481"'Remove this unused "id" local variable.(à–∫|J$2137d0ef-4fb7-4da9-9efc-33ddd237c18d
+∂
+java:S6204-"zReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()' and ensure that the list is unmodified.(™ô®πJ$2a45fa79-4dad-4aca-8f23-45bb76eae04b
