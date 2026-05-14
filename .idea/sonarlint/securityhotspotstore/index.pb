@@ -1,5 +1,31 @@
 
 <
 build.gradle,f\0\f07866736216be0ee2aba49e392191aeae700a35
-S
-#src/main/java/org/example/Main.java,0\b\0ba1b9c7a4878802f938e331cc2d8a042087ec6b
+?
+settings.gradle,0\5\05efc8b1657769a27696d478ded1e95f38737233
+d
+4src/main/java/org/example/TreeStructure/Section.java,1\7\17fbaa5daa8c5307ea10e4789ebe7e395d9d89f6
+a
+1src/main/java/org/example/TreeStructure/Main.java,6\7\67dcaa2cfab14851522b145706ca6be30652aab8
+e
+5src/main/java/org/example/TreeStructure/TestCase.java,2\f\2fc7eacc612a3657247c1b2249fb5af455bdae83
+f
+6src/main/java/org/example/assesment/ExerciseEight.java,4\a\4a5f0ac6c8fcb8adc9e0aead1f28fc4298518b32
+h
+8src/main/java/org/example/assesment/ExerciseFourTwo.java,5\6\56a0876926997ccc91ad9986528dd57cf0a4fea8
+f
+6src/main/java/org/example/assesment/ExerciseSeven.java,b\9\b9a3085b1812487ae5614171b21b59e612f29edb
+i
+9src/main/java/org/example/assesment/ExerciseThreeTwo.java,0\b\0be6987ab6b33ef21877dc6bc7dee90b5b8a5147
+j
+:src/main/java/org/example/assesment/ExerciseFourThree.java,8\2\82cc5ce6cdfbe5394abf75412f8c793ca886f73e
+e
+5src/main/java/org/example/assesment/ExerciseFour.java,5\e\5e65d958cecdab79e71528d877f29ee2cc219a3d
+e
+5src/main/java/org/example/assesment/ExerciseFive.java,3\6\3637915eca43c31443ce2643ee529ce1448b0a52
+e
+5src/main/java/org/example/assesment/ExerciseNine.java,e\9\e99c1bc4dce418e9d9072f993a6b882b5aa05ad3
+d
+4src/main/java/org/example/assesment/ExerciseOne.java,b\5\b5eb695dea0528581368fdcb8c99747c3a97bcc8
+d
+4src/main/java/org/example/assesment/ExerciseSix.java,3\4\3474a4fb50a0385c0357cce4f6d5ac4c50ffe709

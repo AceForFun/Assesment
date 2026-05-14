@@ -1,4 +1,4 @@
-package org.example;
+package org.example.assesment;
 
 public class ExerciseOne {
     //Какие из перегруженных методов вызовут exception?

@@ -1,13 +1,0 @@
-
-
-java:S3518"CMake sure this expression can't be zero before doing this division.(ŠÒ‡ıJ$4ecdfdf4-8686-4696-8ece-f5586db555b2
-e	java:S106"+Replace this use of System.out by a logger.(ÜÄ™gJ$9f8971fd-1348-425c-88b2-70e8f998bbf0
-k	java:S106"+Replace this use of System.out by a logger.(‘Ô¶ŒúÿÿÿÿJ$80bd91fc-81a0-4f21-a8c4-b0c20ba59b73
-f	java:S106"+Replace this use of System.out by a logger.(Ô·êJ$9c00d196-ced6-447d-a3b2-cea5fef5a02b
-q
-java:S1854"5Remove this useless assignment to local variable "a".(ŠÒ‡ıJ$2e15dc48-3ffd-48e4-ab3c-417eb165a687
-k	java:S106"+Replace this use of System.out by a logger.(‰ì±ÀùÿÿÿÿJ$3350f940-5707-4bf3-b1ad-2b5f288d0b03
-b
-java:S1481"&Remove this unused "a" local variable.(ŠÒ‡ıJ$6da96efa-3f56-45aa-aa31-15c23a459943
-k	java:S106!"+Replace this use of System.out by a logger.(´ãœ…ıÿÿÿÿJ$a0314ad6-7460-4e92-be61-8c92270fa2d3
-k	java:S106&"+Replace this use of System.out by a logger.(öˆµüıÿÿÿÿJ$b3b534a3-274a-4041-a026-1da5853f7938

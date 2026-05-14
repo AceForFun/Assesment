@@ -1,4 +1,4 @@
-package org.example;
+package org.example.assesment;
 
 import org.testng.annotations.Test;
 

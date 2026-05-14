@@ -1,9 +1,9 @@
 
-`	java:S112"FDefine and throw a dedicated exception instead of using a generic one.(Ò‚Òéüÿÿÿÿ
-E	java:S106"+Replace this use of System.out by a logger.(“×·ôþÿÿÿÿ
-R
-java:S1144"7Remove this unused private "waitParallelThread" method.(ÅŒÚ÷ùÿÿÿÿ
-’
-java:S1130"wRemove the declaration of thrown exception 'java.lang.InterruptedException', as it cannot be thrown from method's body.(¢þ§Ûøÿÿÿÿ
-t
-java:S2142"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(ä ¹€
+†	java:S112"FDefine and throw a dedicated exception instead of using a generic one.(Ò‚ÒéüÿÿÿÿJ$24d1da2a-f575-4ac8-9b73-5565a2525e82
+k	java:S106"+Replace this use of System.out by a logger.(“×·ôþÿÿÿÿJ$cf1e1389-3227-4269-8e3c-ebed7ce15331
+x
+java:S1144"7Remove this unused private "waitParallelThread" method.(ÅŒÚ÷ùÿÿÿÿJ$6edc29ec-9e20-4137-80b1-676afec34347
+¸
+java:S1130"wRemove the declaration of thrown exception 'java.lang.InterruptedException', as it cannot be thrown from method's body.(¢þ§ÛøÿÿÿÿJ$336ad65d-c63f-4d5c-93b8-760fc97c8ba6
+š
+java:S2142"^Either re-interrupt this method or rethrow the "InterruptedException" that can be caught here.(ä ¹€J$25b93c7c-8187-4039-8fd7-87f81700ea3a

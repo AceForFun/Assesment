@@ -1,9 +1,9 @@
 
 {
-java:S1854"?Remove this useless assignment to local variable "sectionList".(Üú žJ$507a43d0-f525-42f7-9699-06e2f1d1ad77
+java:S1854"?Remove this useless assignment to local variable "sectionList".(Üú žJ$23ddf733-c05c-4647-ba15-ae0543df932e
 w
-java:S1854"<Remove this useless assignment to local variable "sections".(ÇŸÎ;J$58a3d1b0-e90c-4e3d-856f-98f7031654f6
+java:S1854"<Remove this useless assignment to local variable "sections".(ÇŸÎ;J$f68ee6c9-14cc-4ac1-9153-fec6eaddcfbe
 h
-java:S1481"-Remove this unused "sections" local variable.(ÇŸÎ;J$dc4fb564-3431-4c45-a3df-fffd00b88b66
+java:S1481"-Remove this unused "sections" local variable.(ÇŸÎ;J$e39a6685-3250-4849-8448-fe398433dbf0
 l
-java:S1481"0Remove this unused "sectionList" local variable.(Üú žJ$dfa3aa56-a026-4b79-89b1-a7f68e0e145c
+java:S1481"0Remove this unused "sectionList" local variable.(Üú žJ$2c0e4d7f-db8a-44f0-9f5a-8e964180104e

@@ -1,4 +1,4 @@
-package org.example;
+package org.example.assesment;
 
 import static java.lang.System.out;
 

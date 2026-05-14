@@ -1,4 +1,4 @@
-package org.example;
+package org.example.assesment;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;

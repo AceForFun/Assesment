@@ -1,4 +1,4 @@
-package org.example;
+package org.example.assesment;
 
 import java.util.List;
 import lombok.Getter;

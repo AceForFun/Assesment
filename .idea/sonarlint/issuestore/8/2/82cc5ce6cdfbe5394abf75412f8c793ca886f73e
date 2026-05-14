@@ -1,4 +1,4 @@
 
-k	java:S106"+Replace this use of System.out by a logger.(“×·ôþÿÿÿÿJ$1f54e0ef-97a0-44e4-b2d3-f5f7eca71396
+k	java:S106"+Replace this use of System.out by a logger.(“×·ôþÿÿÿÿJ$0f7be580-6bcd-45bb-806b-c8fb13019eaa
 w
-java:S1854#";Remove this useless assignment to local variable "message".(îÊ’ƒJ$252b425f-6bae-4990-ac9f-0e43be057577
+java:S1854#";Remove this useless assignment to local variable "message".(îÊ’ƒJ$30127fc5-77e2-4488-8f2e-978f4283812a

@@ -1,10 +1,10 @@
 
-ï	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(å£≈∞J$68e1c704-da8b-42a8-9325-df9f1d9d0f2f
-w
-java:S1854";Remove this useless assignment to local variable "section".(Åπ‚ÛJ$9131fd8b-7aa8-42fa-b597-3bcd18f2dd59
-q
-java:S1854"6Remove this useless assignment to local variable "id".(à–∫|J$4e012877-0645-4c7e-80f1-5b9d2d517421
-b
-java:S1481"'Remove this unused "id" local variable.(à–∫|J$2137d0ef-4fb7-4da9-9efc-33ddd237c18d
+ï	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.(å£≈∞J$9f480053-597a-4e4b-90a5-91b2a6434882
+~
+java:S1854";Remove this useless assignment to local variable "section".(Åπ‚Û8Àâúﬂ3J$6ffe0a8d-c9ba-4026-b136-323d0c3e7c45
+x
+java:S1854"6Remove this useless assignment to local variable "id".(à–∫|8Àâúﬂ3J$00990174-36b7-41c8-a923-a6d694dc74a3
+i
+java:S1481"'Remove this unused "id" local variable.(à–∫|8Àâúﬂ3J$e55e4a47-8302-494f-869a-5c674fc597c8
 ∂
-java:S6204-"zReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()' and ensure that the list is unmodified.(™ô®πJ$2a45fa79-4dad-4aca-8f23-45bb76eae04b
+java:S6204/"zReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()' and ensure that the list is unmodified.(™ô®πJ$7997bd70-5699-4b7a-a88a-923b61930e4f

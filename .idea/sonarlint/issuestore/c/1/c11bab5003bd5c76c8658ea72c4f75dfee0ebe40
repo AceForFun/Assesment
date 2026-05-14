@@ -1,16 +1,0 @@
-
-}
-java:S4973"<Strings and Boxed types should be compared using "equals()".(†Á¸ÿÿÿÿÿJ$983b90e9-2ed4-40a9-ae99-e9fcb6a52d5e
-x
-java:S4973"<Strings and Boxed types should be compared using "equals()".(õÁÒ—J$a9fe25ce-9534-44f0-b6b0-54d0ba1fd539
-}
-java:S4973"<Strings and Boxed types should be compared using "equals()".(¼Ú–áûÿÿÿÿJ$0c4805ff-d437-4700-b20f-b30431ed4ae5
-a
-java:S2129" Remove this "String" constructor(ëî§ûÿÿÿÿJ$537ef1d0-5bad-48de-9d97-cebe894d6a41
-a
-java:S2129" Remove this "String" constructor(±âÓ›ùÿÿÿÿJ$9f43a7d8-d1f9-490e-815d-f088ce23b479
-k	java:S106"+Replace this use of System.out by a logger.(†Á¸ÿÿÿÿÿJ$fc5561a0-e4a6-499f-8c0c-178e66b75a91
-f	java:S106"+Replace this use of System.out by a logger.(õÁÒ—J$ef3491a4-5535-4c1f-bd68-7bd51ed59bf3
-k	java:S106"+Replace this use of System.out by a logger.(¼Ú–áûÿÿÿÿJ$8e229090-c8e6-4e2b-ab61-e0b20b07fa9b
-k	java:S106"+Replace this use of System.out by a logger.(ççíıÿÿÿÿJ$bbc1b6d4-139b-4ce3-a5e5-7edfdc1333e7
-f	java:S106"+Replace this use of System.out by a logger.(şÊ«¸J$451710a7-7c66-43c0-911f-402511a85d5d

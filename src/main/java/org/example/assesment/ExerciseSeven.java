@@ -1,21 +1,21 @@
-package org.example;
+package org.example.assesment;
 
-import static TreeStructure.Main.getSections;
+
 import static org.example.TreeStructure.Main.getSections;
 
-import TreeStructure.Section;
 import java.util.ArrayList;
 import java.util.List;
+import org.example.TreeStructure.Section;
 import org.testng.annotations.Test;
 
 public class ExerciseSeven {
-    //Найти и записать в sectionList все значения Section после 222?
+  //Найти и записать в sectionList все значения Section после 222?
 
-    @Test
-    public void verifyTestSeven() {
-        var sections = getSections(400);
-        List<Section> sectionList = new ArrayList<>();
-    }
+  @Test
+  public void verifyTestSeven() {
+    var sections = getSections(400);
+    List<Section> sectionList = new ArrayList<>();
+  }
 }
 
 

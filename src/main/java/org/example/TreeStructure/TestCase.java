@@ -1,4 +1,4 @@
-package TreeStructure;
+package org.example.TreeStructure;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;
